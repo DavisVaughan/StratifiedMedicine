@@ -1,7 +1,7 @@
 globalVariables(c("Rules", "est", "LCL", "UCL", "PLE", "label", "N", "estimand",
                   "splitvar", "p.value", "surv", "A", "Subgrps",
                   "LCL0", "UCL0", "est0", "events", "prob.est",
-                  "x", "y"))
+                  "x", "y", "id"))
 #' plot.PRISM
 #'
 #' Plots PRISM results. Options include "tree", "forest", "resample", and "PLE:waterfall".
